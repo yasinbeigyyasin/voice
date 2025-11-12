@@ -1,0 +1,7 @@
+{
+  "name": "Conversational Voice App",
+  "description": "Engage in real-time voice conversations with the Gemini 2.5 Native Audio (Live API). The application provides real-time audio responses and transcriptions for a seamless conversational experience.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
